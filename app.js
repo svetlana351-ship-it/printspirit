@@ -1,6 +1,6 @@
 // PrintSpirit: выбор марки картриджа и сборка ссылки WhatsApp.
 (function () {
-  var phone = '79191103883';
+  var phone = 'Ваш телефон';
   var grid = document.querySelector('.brands__grid');
   var card = document.getElementById('brand-card');
   if (!grid || !card) return;
@@ -24,7 +24,7 @@
   };
 
   function wa(text) {
-    return 'https://wa.me/' + phone + '?text=' + encodeURIComponent(text);
+    return '#';
   }
 
   function reset() {
